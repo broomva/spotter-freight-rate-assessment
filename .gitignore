@@ -1,0 +1,9 @@
+.venv/
+.uv-cache/
+.mpl-cache/
+__pycache__/
+outputs/
+data/
+*.csv
+*.pdf
+.DS_Store
